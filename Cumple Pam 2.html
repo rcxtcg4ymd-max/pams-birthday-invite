@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consejo Imperial de Villanos | Los 39 de Pam</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #000; color: #fff; }
+        h1, h2, h3, h4 { font-family: 'Cinzel', serif; }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .villain-card img {
+            filter: grayscale(100%);
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .villain-card:hover img {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+        .lever-shadow { box-shadow: 0 0 25px rgba(168, 85, 247, 0.4); }
+        .neon-text-purple { text-shadow: 0 0 10px #A855F7; }
+        .neon-text-green { text-shadow: 0 0 10px #22C55E; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- 1. SECCIÓN HERO CON FONDO MÁGICO -->
+    <section class="relative h-screen w-full flex flex-col items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-black/70 z-10"></div>
+            <!-- Esta es la imagen de fondo que trajimos del otro código -->
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80" 
+                 class="w-full h-full object-cover blur-sm" alt="Magic Background">
+        </div>
+
+        <div class="z-20 text-center px-4">
+            <p class="text-purple-500 tracking-[0.4em] uppercase text-sm mb-4 animate-pulse">Sesión del Consejo Imperial</p>
+            <h1 class="text-6xl md:text-8xl font-bold bg-gradient-to-b from-yellow-200 via-yellow-500 to-yellow-700 bg-clip-text text-transparent mb-4">
+                LOS 39 DE PAM
+            </h1>
+            
+            <div class="mt-16 flex flex-col items-center">
+                <p class="text-green-400 font-mono text-xs mb-3">¡TIRA DE LA PALANCA!</p>
+                <button onclick="document.getElementById('details').scrollIntoView({behavior: 'smooth'})" 
+                        class="group relative w-12 h-28 bg-zinc-900 border-2 border-purple-900 rounded-full flex justify-center p-1 lever-shadow hover:border-green-500 transition-colors">
+                    <div class="w-8 h-8 bg-gradient-to-tr from-purple-600 to-fuchsia-400 rounded-full shadow-lg group-active:translate-y-16 transition-transform duration-300"></div>
+                </button>
+                <i data-lucide="chevron-down" class="mt-6 text-purple-500 animate-bounce"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. TARJETAS DE VILLANOS -->
+    <section id="details" class="max-w-7xl mx-auto py-24 px-6">
+        <div class="text-center mb-16">
+            <h3 class="text-3xl font-bold uppercase tracking-widest text-yellow-600">El Círculo Interno</h3>
+            <div class="h-1 w-24 bg-purple-900 mx-auto mt-4"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 text-center">
+            <div class="villain-card group relative overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950">
+                <div class="aspect-[3/4] overflow-hidden">
+                    <img src="izma2.webp" alt="Yzma" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-zinc-950">
+                    <p class="text-lg font-bold text-purple-400 uppercase">Yzma</p>
+                </div>
+            </div>
+            <div class="villain-card group relative overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950">
+                <div class="aspect-[3/4] overflow-hidden">
+                    <img src="malefica.jpg" alt="Maléfica" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-zinc-950">
+                    <p class="text-lg font-bold text-purple-400 uppercase">Maléfica</p>
+                </div>
+            </div>
+            <div class="villain-card group relative overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950">
+                <div class="aspect-[3/4] overflow-hidden">
+                    <img src="ursula.jpg" alt="Úrsula" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-zinc-950">
+                    <p class="text-lg font-bold text-purple-400 uppercase">Úrsula</p>
+                </div>
+            </div>
+            <div class="villain-card group relative overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950">
+                <div class="aspect-[3/4] overflow-hidden">
+                    <img src="scar2.jpg" alt="Scar" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-zinc-950">
+                    <p class="text-lg font-bold text-purple-400 uppercase">Scar</p>
+                </div>
+            </div>
+            <div class="villain-card group relative overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950">
+                <div class="aspect-[3/4] overflow-hidden">
+                    <img src="cruella.webp" alt="Cruella" class="w-full h-full object-cover">
+                </div>
+                <div class="p-4 bg-zinc-950">
+                    <p class="text-lg font-bold text-purple-400 uppercase">Cruella</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. LOGÍSTICA -->
+    <section class="bg-zinc-950 py-20 border-y border-zinc-900">
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8 px-6 mb-16">
+            <div class="glass p-8 rounded-2xl flex items-center space-x-6">
+                <div class="p-4 bg-purple-500/10 rounded-full text-purple-400"><i data-lucide="map-pin"></i></div>
+                <div>
+                    <h4 class="text-yellow-500 font-bold uppercase text-xs">La Guarida</h4>
+                    <p class="text-lg font-light">79 Whiteman St, Southbank</p>
+                </div>
+            </div>
+            <div class="glass p-8 rounded-2xl flex items-center space-x-6">
+                <div class="p-4 bg-green-500/10 rounded-full text-green-400"><i data-lucide="clock"></i></div>
+                <div>
+                    <h4 class="text-yellow-500 font-bold uppercase text-xs">El Ritual</h4>
+                    <p class="text-lg font-light">Viernes, 26 de Junio @ 20:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CÓDIGO DE VILLANOS -->
+    <section class="py-20 px-6 max-w-5xl mx-auto">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl font-bold uppercase tracking-[0.3em] text-white neon-text-purple">El Código de Villano</h3>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass p-6 rounded-2xl border-l-4 border-purple-600 hover:bg-purple-900/10 transition-all group">
+                <i data-lucide="shirt" class="text-purple-500 mb-4 group-hover:scale-110 transition-transform"></i>
+                <h5 class="text-yellow-500 font-bold uppercase text-xs mb-2">Disfraz</h5>
+                <p class="text-sm text-zinc-300 leading-relaxed">¡Elige a tu villano! <span class="text-purple-400 font-bold italic">(Nota: ¡Yzma está reservada para la cumpleañera!)</span>. Pueden repetirse otros, pero nada de Yzmas.</p>
+            </div>
+
+            <div class="glass p-6 rounded-2xl border-l-4 border-green-600 hover:bg-green-900/10 transition-all group">
+                <i data-lucide="beer" class="text-green-500 mb-4 group-hover:scale-110 transition-transform"></i>
+                <h5 class="text-yellow-500 font-bold uppercase text-xs mb-2">Pociones</h5>
+                <p class="text-sm text-zinc-300 leading-relaxed">La barra es tuya. <span class="text-green-400 font-bold">BYOB</span> para mantener el espíritu alto toda la noche.</p>
+            </div>
+
+            <div class="glass p-6 rounded-2xl border-l-4 border-yellow-600 hover:bg-yellow-900/10 transition-all group">
+                <i data-lucide="cookie" class="text-yellow-500 mb-4 group-hover:scale-110 transition-transform"></i>
+                <h5 class="text-yellow-500 font-bold uppercase text-xs mb-2">Botanas</h5>
+                <p class="text-sm text-zinc-300 leading-relaxed">Trae algo de picar. ¿Quieres <span class="text-yellow-400 font-bold underline decoration-dotted">cooperar</span> con la comida? ¡Pregúntale a Pam!</p>
+            </div>
+
+            <div class="glass p-6 rounded-2xl border-l-4 border-blue-600 hover:bg-blue-900/10 transition-all group">
+                <i data-lucide="brain-circuit" class="text-blue-500 mb-4 group-hover:scale-110 transition-transform"></i>
+                <h5 class="text-yellow-500 font-bold uppercase text-xs mb-2">Agilidad Mental</h5>
+                <p class="text-sm text-zinc-300 leading-relaxed">Prepárate para la <span class="text-blue-400 font-bold">Trivia de Villanos</span>. Solo las mentes más agudas sobreviven.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TRIVIA -->
+    <section class="py-24 px-6 max-w-xl mx-auto">
+        <div class="glass p-10 rounded-3xl text-center relative overflow-hidden border-purple-900/50">
+            <div id="trivia-container">
+                <h3 class="text-yellow-600 text-xs uppercase mb-6 tracking-widest">Trivia Imperial</h3>
+                <p id="question" class="text-xl mb-8 font-light min-h-[3rem]">Cargando pregunta...</p>
+                <div class="grid gap-3" id="options"></div>
+            </div>
+            <div id="feedback" class="hidden absolute inset-0 bg-black/95 flex flex-col justify-center items-center z-50 transition-opacity">
+                <div id="feedback-icon" class="w-20 h-20 mb-4"></div>
+                <p id="feedback-text" class="text-xl font-bold uppercase tracking-widest"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-zinc-700 text-[10px] uppercase tracking-[0.8em]">
+        Larga Vida al Mal • 2026
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        const triviaData = [
+            { q: "¿En qué animal planeaba Yzma convertir originalmente a Kuzco?", a: "Llama", opt: ["Llama", "Víbora", "Cucaracha"] },
+            { q: "¿Cuál era el verdadero nombre de nacimiento de Scar?", a: "Taka", opt: ["Taka", "Mufasa", "Ahadi"] },
+            { q: "¿Cómo se llaman las anguilas mascota de Úrsula?", a: "Flotsam & Jetsam", opt: ["Flotsam & Jetsam", "Pánico & Pena", "Roscoe & DeSoto"] }
+        ];
+        let currentQ = 0;
+
+        function updateQuestion() {
+            const q = triviaData[currentQ];
+            document.getElementById('question').innerText = q.q;
+            const optionsDiv = document.getElementById('options');
+            optionsDiv.innerHTML = '';
+            q.opt.forEach(o => {
+                const btn = document.createElement('button');
+                btn.className = "w-full py-4 rounded-xl bg-black/40 border border-zinc-800 hover:border-purple-500 transition-all hover:bg-purple-900/10";
+                btn.innerText = o;
+                btn.onclick = () => checkAnswer(o);
+                optionsDiv.appendChild(btn);
+            });
+        }
+
+        function checkAnswer(ans) {
+            const feedback = document.getElementById('feedback');
+            const feedbackText = document.getElementById('feedback-text');
+            const feedbackIcon = document.getElementById('feedback-icon');
+            const isCorrect = ans === triviaData[currentQ].a;
+
+            feedback.classList.remove('hidden');
+            feedback.classList.add('flex');
+
+            if(isCorrect) {
+                feedbackText.innerText = "¡Correcto!";
+                feedbackText.className = "text-green-500 font-bold uppercase tracking-widest";
+                feedbackIcon.innerHTML = '<i data-lucide="check-circle-2" class="w-20 h-20"></i>';
+                feedbackIcon.className = "text-green-500";
+            } else {
+                feedbackText.innerText = "¡Insignificante!";
+                feedbackText.className = "text-red-500 font-bold uppercase tracking-widest";
+                feedbackIcon.innerHTML = '<i data-lucide="x-circle" class="w-20 h-20"></i>';
+                feedbackIcon.className = "text-red-500";
+            }
+            lucide.createIcons();
+
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+                if(isCorrect) {
+                    currentQ++;
+                    if(currentQ < triviaData.length) {
+                        updateQuestion();
+                    } else {
+                        document.getElementById('trivia-container').innerHTML = 
+                        "<h3 class='text-yellow-500 text-2xl uppercase mb-2'>Consejo Completado</h3><p class='text-zinc-400 italic'>Nos vemos en la guarida, villano.</p>";
+                    }
+                }
+            }, 1500);
+        }
+
+        updateQuestion();
+    </script>
+</body>
+</html>
